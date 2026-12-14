@@ -1,5 +1,11 @@
 # Meet Notes 1.1 — اتصال آوال‌آی
 
+A local web app for transcribing Persian meetings with Scribe v2 and editing the transcript with DeepSeek. The original transcript stays available for review; the cleaned version can be exported to Word or TXT.
+
+![Illustrated example: raw and edited Persian transcript side by side](docs/transcript-preview.svg)
+
+*Illustrated preview with synthetic text, not a live service output. Speaker labels depend on the transcriber response.*
+
 ## راه‌اندازی ویندوز
 ۱. بسته را استخراج کنید و start_windows.bat را اجرا کنید (Python 3.11 یا جدیدتر).
 ۲. آدرس http://127.0.0.1:8000 را باز کنید.
