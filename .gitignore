@@ -1,0 +1,13 @@
+.venv/
+data/
+__pycache__/
+.pytest_cache/
+
+# Local secrets and session data
+.env
+.env.*
+settings.json
+*.sqlite
+*.sqlite-*
+*.pem
+*.key
